@@ -1,2 +1,4 @@
-Welcome to the DataMill wiki!
--[Share card](https://github.com/stackroute/DataMill/wiki/share.md)
+##Welcome to the DataMill
+
+
+-[Share Data Model](https://github.com/stackroute/DataMill/wiki/share.md)

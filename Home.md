@@ -7,4 +7,3 @@
 
 -[Share Data Model](https://github.com/stackroute/DataMill/wiki/share)
 
--[Share Data Model](https://github.com/stackroute/DataMill/wiki/share)

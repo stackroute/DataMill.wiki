@@ -1,2 +1,7 @@
 ##Welcome to the DataMill
-- [Share Data Model](https://github.com/stackroute/DataMill/wiki/share)
+
+
+-[Share Data Model](https://github.com/stackroute/DataMill/wiki/share.md)
+____________________________________________________________________________________________
+-[Pattern Mix Details](https://github.com/stackroute/DataMill/wiki/PatternMix.md)
+

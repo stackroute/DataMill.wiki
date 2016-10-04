@@ -1,6 +1,6 @@
-## Pattern Mix
 
-### What is Datamill?
+
+#### What is Datamill?
 - Datamill is a productive tool to generate huge amount of data.
 - Continuous feed.
 - Generating Data close to real world Domain.
@@ -14,12 +14,12 @@
 
  ### Usage
 
- - Datamill simulates the behavioural Data.
+ - Datamill simulates the behavioral Data.
  - Helps in production of better quality Product.
- - Provides Content For testing
+ - Provides Content For testing.
  	- Continuous testing.
         - Refined testing.
-        - Meaningfull testing.
+        - Meaningful testing.
 
 
 

@@ -2,3 +2,4 @@
 
 
 -[Share Data Model](https://github.com/stackroute/DataMill/wiki/share.md)
+-[Pattern Mix Details](https://github.com/stackroute/DataMill/wiki/PatternMix.md)
